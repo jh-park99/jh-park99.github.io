@@ -11,9 +11,9 @@ I earned my B.S. in Naval Architecture and Ocean Engineering and Artificial Inte
 </p>
 
 <p style="font-size: 16px;">
-My research focuses on diffusion and flow models for learning and inference from imperfect observations.
-I develop efficient methods for image and video inverse problems and study generative-model training from corrupted data when clean data are scarce or unavailable.
-I am interested in extending this background to computational pathology and medical image analysis, with an emphasis on robustness, quantitative accuracy, and clinically meaningful evaluation.
+My research focuses on learning and controlling generative priors, particularly diffusion and flow-based models.
+I study how to train these models from noisy or incomplete observations when clean supervision is scarce or unavailable, and how to steer pretrained priors using task-specific constraints.
+Building on this work, I aim to integrate scientific knowledge with generative modeling to enable reliable reconstruction, prediction, and controlled generation in real-world scientific applications.
 </p>
 
 ## News
