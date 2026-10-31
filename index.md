@@ -12,8 +12,7 @@ I earned my B.S. in Naval Architecture and Ocean Engineering and Artificial Inte
 
 <p style="font-size: 16px;">
 My research focuses on learning and controlling generative priors, particularly diffusion and flow-based models.
-I study how to train these models from noisy or incomplete observations when clean supervision is scarce or unavailable, and how to steer pretrained priors using task-specific constraints.
-Building on this work, I aim to integrate scientific knowledge with generative modeling to enable reliable reconstruction, prediction, and controlled generation in real-world scientific applications.
+I study how to learn these priors from noisy or incomplete observations when clean supervision is scarce or unavailable, and how to steer their sampling dynamics for image and video reconstruction, controllable generation, and editing.
 </p>
 
 ## News
