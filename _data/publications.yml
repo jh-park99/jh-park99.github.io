@@ -1,7 +1,7 @@
 main:
 
   - title: "[P1] Maximum-Likelihood Score Matching: A Unified Likelihood Perspective on Diffusion Training from Corrupted Data"
-    authors: <strong>Jonghyun Park</strong>, Haoye Lu, Jong Chul Ye, Ricardo Baptista, Yaoliang Yu
+    authors: <strong>Jonghyun Park</strong>, Haoye Lu, Jong Chul Ye, Ricardo Baptista&dagger;, Yaoliang Yu&dagger;
     conference: Preprint
     image: ./assets/img/mlsm.png
     image_fit: contain
